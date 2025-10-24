@@ -59,8 +59,7 @@
 
 ## Структура проекта
 ```
-├── Depression-2.ipynb        # Jupyter Notebook с кодом анализа
-├── data/                     # Исходные данные (dataset.csv)
+├── Depression.ipynb        # Jupyter Notebook с кодом анализа
 ├── README.md                 # Описание проекта
 └── requirements.txt          # Список зависимостей
 ```
